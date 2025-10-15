@@ -1,0 +1,152 @@
+.container{
+flex-wrap:wrap;
+display:flex;
+justify-content: space-around;
+gap:8px;
+flex-direction: row;
+}
+.child-1{
+   /*border:2px solid black;*/
+   height:400px; 
+   width:320px;
+   justify-content: center;
+   align-items: center;
+   position:relative;
+   /* background-color: lightcoral; */
+
+}
+.child-2{
+    /*border:2px solid black; */
+    height:400px; 
+    width:320px;
+    justify-content: center;
+   align-items: center;
+    /* background-color: lightcoral; */
+    
+  
+}
+.child-3{
+    /*border:2px solid black; */
+    height:400px; 
+    width:320px;
+    justify-content: center;
+   align-items: center;
+   justify-content: space-around;
+    /* background-color: lightcoral; */
+}
+.child-4{
+  /* border:2px solid black; */
+    height:400px; 
+    width:320px;
+    justify-content: center;
+   align-items: center;
+   justify-content: space-around;
+    /* background-color: lightcoral; */
+    
+   
+}
+.child-5{
+   /*  border:2px solid black; */
+   height:400px; 
+    width:320px;
+    justify-content: center;
+   align-items: center;
+   justify-content: space-around;
+    /* background-color: lightcoral; */
+   
+}
+.child-6{
+   /* border:2px solid black; */
+    height:400px; 
+    width:320px;
+    justify-content: center;
+   align-items: center;
+   justify-content: space-around;
+    /* background-color: lightcoral; */
+}
+.child-7{
+   /* border:2px solid black; */
+    height: 400px;
+    width:320px;
+    justify-content: center;
+   align-items: center;
+   justify-content: space-around;
+    /* background-color: lightcoral; */
+}
+.child-8{
+   /*border:2px solid black; */
+    height: 400px;
+    width:320px;
+    justify-content: center;
+   align-items: center;
+   justify-content: space-around;
+    /* background-color: lightcoral; */
+    
+ 
+    
+   
+}
+img{
+    width:100%;
+}
+.child-4 p{
+    margin-top: 58px;
+}
+.child-5 p{
+    margin-top: 50px;
+}
+.child-6 p{
+    margin-bottom: 66px;
+}
+.child-7 p{
+    margin-top: 30px;
+}
+.child-8 p{
+    margin-bottom:10px;
+}
+p{
+    /* position:absolute;
+    color:black;
+    opacity:0; */
+     /* display: block;  */
+}
+ /* .child-1:hover>.img1{
+    display:none;
+    
+} 
+.child-1:hover~.p{
+    opacity: 1;
+} */
+ img{
+    display: block;
+ }
+ p{
+    background-color: rgb(242, 172, 172);
+    color: black;
+    height: 250px;
+    width: 300px;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    opacity: 0;
+    transition-delay: 2s;
+     transition: all 1s ease;
+      border-radius: 60px;
+      animation-timing-function: ease;
+      
+
+ }
+.all:hover>img{
+    display: none;
+}
+.all:hover>p{
+    opacity: 1;
+}
+/* .child-1:hover>img{
+    display: none;
+}
+.child-1:hover>p{
+    opacity: 1;
+} */
